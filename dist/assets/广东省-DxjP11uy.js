@@ -1,1 +1,0 @@
-var e=`广东省`,t=2,n=2,r={东莞市:[{name:`西湖乐园`,level:`5A`,address:`南城街道西平村板岭西水库`,category:`风景名胜`}],中山市:[{name:`中山海关`,level:`5A`,address:`中山五路15号`,category:`宗教场所`}]},i={province:e,city_count:2,spot_count:2,cities:r};export{r as cities,t as city_count,i as default,e as province,n as spot_count};

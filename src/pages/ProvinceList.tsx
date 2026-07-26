@@ -12,7 +12,7 @@ export default function ProvinceList() {
   const [spotCounts, setSpotCounts] = useState<Record<string, number>>({});
 
   // 只显示有数据文件的省份
-  const PROVINCES_WITH_DATA = ["北京市", "天津市", "河北省", "台湾省", "吉林省", "四川省", "宁夏回族自治区", "安徽省", "山东省", "山西省", "广东省"];
+  const PROVINCES_WITH_DATA = ["北京市", "天津市", "河北省", "台湾省", "吉林省", "四川省", "宁夏回族自治区", "安徽省", "山东省", "山西省", "广东省", "广西壮族自治区"];
 
   const provinces = getAllProvinces().filter((p: ProvinceInfo) =>
     PROVINCES_WITH_DATA.includes(p.name)
